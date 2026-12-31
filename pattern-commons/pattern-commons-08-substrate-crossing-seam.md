@@ -2,9 +2,9 @@
 
 ---
 
-**Status:** Draft v0.3 — post-prototype revision. The prototype this entry was written ahead of now exists: Phases 0–3 complete and verified at [`fb05ea1`](https://github.com/jediwright/employment-seam) (eight governed runs against a live PDS; 51/51 tests). Known Limits closed by that evidence are marked as such; the rest remain open.  
+**Status:** Draft v0.3.1 — v0.3 with one dated correction, in What Comes Next. The prototype this entry was written ahead of now exists: Phases 0–3 complete and verified at [`fb05ea1`](https://github.com/jediwright/employment-seam) (eight governed runs against a live PDS; 51/51 tests). Known Limits closed by that evidence are marked as such; the rest remain open.  
 
-**Date:** August 31, 2026 (v0.3) · August 30, 2026 (v0.2) · August 18, 2026 (v0.1.4)  
+**Date:** December 31, 2026 (v0.3.1) · August 31, 2026 (v0.3) · August 30, 2026 (v0.2) · August 18, 2026 (v0.1.4)  
 
 **Author:** J. Wright (UX Minds, LLC) · AI-assisted  
 
@@ -874,9 +874,18 @@ What remains, as of v0.3:
 6. **Phase 2 of the build — sync layer swap** (dialog-db / Hexane
    horizon); the seam is written so that the sync layer is swappable.
 
+   > **Correction, 2026-12-31.** Hexane isn't a sync layer, so it can't be
+   > what this swap moves to. It's the
+   > [column storage engine](https://github.com/automerge/automerge/tree/main/rust/hexane)
+   > inside Automerge. The rest of the item stands: the seam is written so
+   > that the sync layer can be swapped, and that swap is still untested. The
+   > original text is unchanged above.
+
 ---
 
 ## Changelog
+
+**v0.3.1 (2026-12-31).** Dated correction added to item 6 of *What Comes Next*, which named Hexane as a possible replacement for the sync layer. Hexane is the storage engine inside Automerge, not a sync layer. The original text is kept. No change to the pattern, the records, the Known Limits, or any result. Status and Date lines updated for the new version.
 
 **v0.3 (2026-08-31).** Post-prototype revision under manifest r7.2 (Mode 1, single context, no Counter-Pass; ⚑ SINGLE-CONTEXT — NOT PANELED). Base: v0.2.1 at `ad115ca` (sha `695b83b8…`), fetched and sha-verified before editing. Every revision below is sourced to a primary read — Survival Ledger entries SL-0114, SL-0121, SL-0128, SL-0129, SL-0188, SL-0189 (tail SL-0194); `docs/observation-log-pc08.md` and `substrate-crossing/docs/CONVENTIONS.md` v0.4 at `fb05ea1`; UFO Lexicon v2.6 — not to handoffs or session memory. (1) Epistemic-position section rewritten: history kept ("authored before its prototype existed"), present state added; NI-5 line corrected from "in force" to CLOSED at two-substrate scope (SL-0128) with the Counter-Pass gate named. (2) Known Limits table gains a **Status** column; KL-1 CLOSED (SL-0121); KL-2 closed for PDS/firehose, AppView drop observed, migration half OPEN; KL-8a and KL-8c CLOSED (SL-0114), 8b open — the "displacing evidence required to relax" wording is retired per SL-0114's correction; KL-10 bounded in-evidence (SL-0189); KL-12 OPEN per Lexicon v2.5 L1; KL-5 row's "NI-5 discipline holds" clause removed. (3) All vocabulary tags updated from *(PROPOSED)* to registered v2.3 (SL-0129). (4) Routed lines 6 and 18b promoted from candidate text into design prose — 18b into the Grant Model ("What a grant authorizes — as implemented"), line 6 into the Gate ("Subset confinement — as implemented"); SL-0193 successor gate closed. (5) TOCTOU note extended with the as-implemented fire-time re-verification (Run 8). (6) How It Sits table evidence cell → prototype-verified on this stack. (7) Landscape empirical note extended through Phase 3; Dogwood asymmetry sentence unchanged. (8) Vocabulary Queue section replaced by a Promotion Record (what was proposed, where each item landed, what is still PROPOSED); V2-F6 divergence note marked resolved. (9) What Comes Next rewritten — old items discharged; six live items. (10) Phase 3 As-Implemented Terms retitled "registered (UFO Lexicon v2.6)"; the two principles marked seam-scoped. (11) Header: Status line reader-facing; Artifact B reference r2.4 → r2.10; stamp block and footer stamps refreshed. **Not decided here:** the series-wide convention for governance headers on public entries (F-B4) — scoped to PC#00 by operator ruling; this entry keeps the series convention. **Repo-side companion:** root `README.md` #8 line "Design intent, prototype-pending" → prototype-verified (same commit). No design verdict modified; no Counter-Pass verdict reopened.
 
